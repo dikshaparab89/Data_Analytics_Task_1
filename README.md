@@ -1,6 +1,6 @@
 # Data Analyst Internship – Task 1
 
-## Data Cleaning and Preprocessing
+## Superstore Sales Data Cleaning and Preprocessing
 
 ### Project Overview
 This project focuses on cleaning and preprocessing the Superstore Sales dataset using Microsoft Excel.
